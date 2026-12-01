@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Local Service – Tailwind CSS landing page template</title>
+  <meta name="description" content="Free one-page Tailwind CSS template for local service businesses: hero, services, prices, reviews, FAQ and a contact form.">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --color-brand-50: #eef5ff;
+      --color-brand-100: #d9e8ff;
+      --color-brand-500: #1f74e6;
+      --color-brand-600: #0b5fd0;
+      --color-brand-700: #0a4aa3;
+      --color-ink: #081230;
+      --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+    }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-white text-ink antialiased">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-30 border-b border-slate-200/70 bg-white/85 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
+      <a href="#" class="flex items-center gap-2 font-bold">
+        <span class="grid size-9 place-items-center rounded-lg bg-brand-600 text-white">LS</span>
+        <span>Local&nbsp;Service</span>
+      </a>
+      <nav class="hidden gap-7 text-sm font-medium text-slate-600 md:flex">
+        <a href="#services" class="hover:text-brand-600">Services</a>
+        <a href="#prices" class="hover:text-brand-600">Prices</a>
+        <a href="#reviews" class="hover:text-brand-600">Reviews</a>
+        <a href="#faq" class="hover:text-brand-600">FAQ</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <a href="tel:+10000000000" class="hidden text-sm font-semibold text-slate-700 sm:block">+1 000 000 0000</a>
+        <a href="#contact" class="rounded-lg bg-brand-600 px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-brand-700">Get a quote</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="relative overflow-hidden bg-gradient-to-b from-brand-50 to-white">
+      <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 py-16 md:grid-cols-2 md:py-24">
+        <div>
+          <p class="mb-4 inline-flex items-center gap-2 rounded-full bg-white px-3 py-1 text-xs font-semibold text-brand-700 ring-1 ring-brand-100">
+            <span class="size-2 rounded-full bg-emerald-500"></span> Free visits this week
+          </p>
+          <h1 class="text-4xl font-extrabold tracking-tight text-balance sm:text-5xl">Reliable home repairs, done on the first visit</h1>
+          <p class="mt-5 max-w-xl text-lg text-slate-600">Clear prices before we start, a fixed arrival window and a 12-month guarantee on every job. Replace this text with one sentence about what you do and where.</p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#contact" class="rounded-lg bg-brand-600 px-5 py-3 font-semibold text-white shadow hover:bg-brand-700">Book a visit</a>
+            <a href="#prices" class="rounded-lg bg-white px-5 py-3 font-semibold text-ink ring-1 ring-slate-200 hover:ring-brand-500">See prices</a>
+          </div>
+          <dl class="mt-10 grid max-w-md grid-cols-3 gap-4 text-center">
+            <div class="rounded-xl bg-white p-3 ring-1 ring-slate-200"><dt class="text-xs text-slate-500">Jobs done</dt><dd class="text-xl font-bold">1,200+</dd></div>
+            <div class="rounded-xl bg-white p-3 ring-1 ring-slate-200"><dt class="text-xs text-slate-500">Rating</dt><dd class="text-xl font-bold">4.9★</dd></div>
+            <div class="rounded-xl bg-white p-3 ring-1 ring-slate-200"><dt class="text-xs text-slate-500">Reply</dt><dd class="text-xl font-bold">&lt; 1 h</dd></div>
+          </dl>
+        </div>
+        <div class="relative">
+          <div class="aspect-[4/3] rounded-2xl bg-gradient-to-br from-brand-500 to-brand-700 p-6 shadow-xl">
+            <div class="flex h-full flex-col justify-end rounded-xl bg-white/10 p-5 text-white ring-1 ring-white/20">
+              <p class="text-sm opacity-80">Put a real photo of your team here</p>
+              <p class="mt-1 text-2xl font-bold">Your team at work</p>
+            </div>
+          </div>
+          <div class="absolute -bottom-5 -left-4 rounded-xl bg-white p-4 shadow-lg ring-1 ring-slate-200">
+            <p class="text-sm font-semibold">“Came on time, fixed it in an hour.”</p>
+            <p class="text-xs text-slate-500">– A happy customer</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="mx-auto max-w-6xl px-4 py-16">
+      <h2 class="text-3xl font-bold tracking-tight">Services</h2>
+      <p class="mt-2 text-slate-600">Three to six services is enough. Name each one the way customers search for it.</p>
+      <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <article class="rounded-2xl p-6 ring-1 ring-slate-200 transition hover:-translate-y-0.5 hover:shadow-md">
+          <div class="grid size-11 place-items-center rounded-lg bg-brand-50 text-brand-600">
+            <svg class="size-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l9-8 9 8M5 10v10h14V10"/></svg>
+          </div>
+          <h3 class="mt-4 font-semibold">General repairs</h3>
+          <p class="mt-2 text-sm text-slate-600">Doors, shelves, small plumbing and everything on your to-do list.</p>
+        </article>
+        <article class="rounded-2xl p-6 ring-1 ring-slate-200 transition hover:-translate-y-0.5 hover:shadow-md">
+          <div class="grid size-11 place-items-center rounded-lg bg-brand-50 text-brand-600">
+            <svg class="size-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg>
+          </div>
+          <h3 class="mt-4 font-semibold">Electrical work</h3>
+          <p class="mt-2 text-sm text-slate-600">Sockets, lighting and safety checks by a licensed electrician.</p>
+        </article>
+        <article class="rounded-2xl p-6 ring-1 ring-slate-200 transition hover:-translate-y-0.5 hover:shadow-md">
+          <div class="grid size-11 place-items-center rounded-lg bg-brand-50 text-brand-600">
+            <svg class="size-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 20h16M6 16l10-10 2 2-10 10H6v-2z"/></svg>
+          </div>
+          <h3 class="mt-4 font-semibold">Painting</h3>
+          <p class="mt-2 text-sm text-slate-600">Walls and ceilings, with furniture protection and clean-up included.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Prices -->
+    <section id="prices" class="bg-slate-50">
+      <div class="mx-auto max-w-6xl px-4 py-16">
+        <h2 class="text-3xl font-bold tracking-tight">Prices</h2>
+        <p class="mt-2 text-slate-600">Showing a price range answers the first question most visitors have.</p>
+        <div class="mt-8 grid gap-5 md:grid-cols-3">
+          <div class="rounded-2xl bg-white p-6 ring-1 ring-slate-200">
+            <h3 class="font-semibold">Small job</h3>
+            <p class="mt-3 text-4xl font-extrabold">$59</p>
+            <p class="text-sm text-slate-500">up to 1 hour</p>
+            <ul class="mt-5 space-y-2 text-sm text-slate-700">
+              <li class="flex gap-2"><span class="text-brand-600">✓</span> Arrival window of 2 hours</li>
+              <li class="flex gap-2"><span class="text-brand-600">✓</span> Basic materials included</li>
+            </ul>
+          </div>
+          <div class="relative rounded-2xl bg-ink p-6 text-white shadow-xl">
+            <span class="absolute -top-3 right-6 rounded-full bg-brand-500 px-3 py-1 text-xs font-semibold">Most booked</span>
+            <h3 class="font-semibold">Half day</h3>
+            <p class="mt-3 text-4xl font-extrabold">$189</p>
+            <p class="text-sm text-slate-300">up to 4 hours</p>
+            <ul class="mt-5 space-y-2 text-sm text-slate-200">
+              <li class="flex gap-2"><span class="text-brand-100">✓</span> Several small jobs in one visit</li>
+              <li class="flex gap-2"><span class="text-brand-100">✓</span> 12-month guarantee</li>
+            </ul>
+            <a href="#contact" class="mt-6 block rounded-lg bg-brand-500 px-4 py-2.5 text-center font-semibold hover:bg-brand-600">Book now</a>
+          </div>
+          <div class="rounded-2xl bg-white p-6 ring-1 ring-slate-200">
+            <h3 class="font-semibold">Project</h3>
+            <p class="mt-3 text-4xl font-extrabold">Quote</p>
+            <p class="text-sm text-slate-500">after a free visit</p>
+            <ul class="mt-5 space-y-2 text-sm text-slate-700">
+              <li class="flex gap-2"><span class="text-brand-600">✓</span> Written estimate</li>
+              <li class="flex gap-2"><span class="text-brand-600">✓</span> Fixed price, no surprises</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews" class="mx-auto max-w-6xl px-4 py-16">
+      <h2 class="text-3xl font-bold tracking-tight">What customers say</h2>
+      <div class="mt-8 grid gap-5 md:grid-cols-3">
+        <figure class="rounded-2xl p-6 ring-1 ring-slate-200">
+          <p class="text-amber-500">★★★★★</p>
+          <blockquote class="mt-3 text-slate-700">“Booked in the morning, fixed by lunch. The price was exactly what they said.”</blockquote>
+          <figcaption class="mt-4 text-sm font-semibold">Customer name</figcaption>
+        </figure>
+        <figure class="rounded-2xl p-6 ring-1 ring-slate-200">
+          <p class="text-amber-500">★★★★★</p>
+          <blockquote class="mt-3 text-slate-700">“Polite, tidy and fast. They even took the old fittings away.”</blockquote>
+          <figcaption class="mt-4 text-sm font-semibold">Customer name</figcaption>
+        </figure>
+        <figure class="rounded-2xl p-6 ring-1 ring-slate-200">
+          <p class="text-amber-500">★★★★★</p>
+          <blockquote class="mt-3 text-slate-700">“Clear communication from the first message. Will call again.”</blockquote>
+          <figcaption class="mt-4 text-sm font-semibold">Customer name</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="bg-slate-50">
+      <div class="mx-auto max-w-3xl px-4 py-16">
+        <h2 class="text-3xl font-bold tracking-tight">Questions</h2>
+        <div class="mt-8 divide-y divide-slate-200 rounded-2xl bg-white ring-1 ring-slate-200">
+          <details class="group p-5" open>
+            <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">Which areas do you cover?<span class="transition group-open:rotate-45">+</span></summary>
+            <p class="mt-3 text-slate-600">List your towns or districts here – it also helps local search.</p>
+          </details>
+          <details class="group p-5">
+            <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">How fast can you come?<span class="transition group-open:rotate-45">+</span></summary>
+            <p class="mt-3 text-slate-600">Usually within 1–2 working days. Urgent visits are possible.</p>
+          </details>
+          <details class="group p-5">
+            <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">Do you give a guarantee?<span class="transition group-open:rotate-45">+</span></summary>
+            <p class="mt-3 text-slate-600">Yes, 12 months on labour for every job.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="mx-auto max-w-6xl px-4 py-16">
+      <div class="grid gap-10 rounded-3xl bg-ink p-8 text-white md:grid-cols-2 md:p-12">
+        <div>
+          <h2 class="text-3xl font-bold tracking-tight">Get a quote today</h2>
+          <p class="mt-3 text-slate-300">Tell us what needs doing. We reply within an hour on working days.</p>
+          <ul class="mt-8 space-y-3 text-sm">
+            <li><span class="text-slate-400">Phone:</span> +1 000 000 0000</li>
+            <li><span class="text-slate-400">Email:</span> hello@example.com</li>
+            <li><span class="text-slate-400">Hours:</span> Mon–Fri 8:00–18:00</li>
+          </ul>
+        </div>
+        <form class="grid gap-4" action="#" method="post">
+          <label class="grid gap-1 text-sm">Name
+            <input name="name" required class="rounded-lg bg-white/10 px-3 py-2.5 ring-1 ring-white/20 outline-none focus:ring-2 focus:ring-brand-500">
+          </label>
+          <label class="grid gap-1 text-sm">Phone or email
+            <input name="contact" required class="rounded-lg bg-white/10 px-3 py-2.5 ring-1 ring-white/20 outline-none focus:ring-2 focus:ring-brand-500">
+          </label>
+          <label class="grid gap-1 text-sm">What needs doing?
+            <textarea name="message" rows="4" class="rounded-lg bg-white/10 px-3 py-2.5 ring-1 ring-white/20 outline-none focus:ring-2 focus:ring-brand-500"></textarea>
+          </label>
+          <button class="rounded-lg bg-brand-500 px-5 py-3 font-semibold hover:bg-brand-600">Send request</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 py-6 text-sm text-slate-500 sm:flex-row">
+      <p>© Local Service. All rights reserved.</p>
+      <p>Template by <a class="font-medium text-slate-700 hover:text-brand-600" href="https://kokybiskasvetaine.lt/">KokybiskaSvetaine.lt</a></p>
+    </div>
+  </footer>
+</body>
+</html>
